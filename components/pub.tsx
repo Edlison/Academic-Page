@@ -37,7 +37,7 @@ export function Pub({
           {resources.map(({ label, href }) => (
             <a
               key={label}
-              className="px-2.5 py-1 rounded-lg text-xs text-slate-500 font-medium !bg-gray-200/80 capitalize mr-2"
+              className="px-2.5 py-1 rounded-lg text-xs font-medium !bg-[color-mix(in_srgb,var(--accent-color)_9%,white)] capitalize mr-2"
               href={href}
               rel="noopener noreferrer"
               target="_blank"

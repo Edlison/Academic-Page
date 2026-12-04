@@ -4,7 +4,7 @@ export function MdxAnchor({ className, href, ...props }: AnchorHTMLAttributes<HT
   const external = href?.startsWith("http") ?? false;
   const classes = [
     className,
-    "text-blue-600",
+    "link-invert",
     external ? "after:content-['_↗']" : undefined,
   ]
     .filter(Boolean)

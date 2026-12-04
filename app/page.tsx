@@ -5,6 +5,7 @@ import ContactContent from "@/content/home/contact.mdx";
 import MiscContent from "@/content/home/misc.mdx";
 import NewsContent from "@/content/home/news.mdx";
 import PubsContent from "@/content/home/pubs.mdx";
+import { NewsList } from "@/components/news-list";
 import { Section } from "@/components/section";
 
 export default function HomePage() {
@@ -36,7 +37,7 @@ export default function HomePage() {
       </div>
 
       <Section className="mt-12" title="News">
-        <NewsContent />
+        <NewsContent components={{ ul: NewsList }} />
       </Section>
 
       <Section className="mt-12" title="Publications">

@@ -5,14 +5,14 @@
 }
 
 :root {
-  /* orange: #c67d4a,
-     blue: #333366,
-     black: #000000 */
-  --link-color: #333366;
-  --link-hover-color: #c67d4a;
+  --hermes-orange: #c67d4a;
+  --iphone-burgundy: #2e0f14;
+  --accent-color: var(--iphone-burgundy);
+  --link-color: var(--accent-color);
+  --link-hover-color: var(--iphone-burgundy);
   --heading-color: #000000;
   --bold-color: #000000;
-  --selection-bg: #c67d4a;
+  --selection-bg: var(--accent-color);
 }
 
 html,
@@ -24,10 +24,12 @@ body {
 
 ::selection {
   background: var(--selection-bg);
+  color: white;
 }
 
 ::-moz-selection {
   background: var(--selection-bg);
+  color: white;
 }
 
 *:focus-visible {
@@ -38,12 +40,12 @@ code {
   @apply text-sm font-mono text-purple-700 font-medium;
 }
 
-.link-invert a {
+:is(a.link-invert, .link-invert a) {
   @apply bg-white;
   color: var(--link-color);
 }
 
-.link-invert a:hover {
+:is(a.link-invert, .link-invert a):hover {
   color: var(--link-hover-color);
 }
 
